@@ -1,0 +1,47 @@
+# ─── Python ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Virtuelle Umgebungen ────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Django ──────────────────────────────────────────────
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# ─── Umgebungsvariablen / Secrets ────────────────────────
+.env
+.env.local
+
+# ─── IDE & Editor ────────────────────────────────────────
+.idea/
+.vscode/
+
+# ─── Tests & Coverage ────────────────────────────────────
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+
+# ─── OS-spezifisch ───────────────────────────────────────
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+# macOS
+.DS_Store
+
+# ─── Distribution / Build ────────────────────────────────
+build/
+dist/
+*.egg-info/
